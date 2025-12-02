@@ -13,18 +13,6 @@ Identifies and classifies:
 * Produces clean, structured token output
 * Modular code design with separate .c and .h files
 
-📁 Project Structure
-/c-lexical-analyzer
-│── src/
-│   ├── main.c
-│   ├── lexer.c
-│   ├── lexer.h
-│── input/
-│   └── sample.c
-│── README.md
-│── .gitignore
-│── Makefile (optional)
-
 🚀 How to Build & Run
     Compile
     gcc main.c lexer.c -o lexical_analyzer
